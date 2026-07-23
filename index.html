@@ -100,6 +100,107 @@
     .price-item { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.82rem; color: rgba(255,255,255,0.7); font-weight: 300; }
     .pi-dot { width: 5px; height: 5px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
     .cta-btn { display: block; background: linear-gradient(135deg, var(--gold-light), #E8CF9A); color: var(--wine-dark); font-family: 'Jost', sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; padding: 1.2rem 2rem; border-radius: 50px; text-decoration: none; margin-bottom: 1.4rem; box-shadow: 0 6px 24px rgba(0,0,0,0.25); transition: transform 0.2s, box-shadow 0.2s; }
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protocolo Emagreça Já – Alexsandra Nunes Nutricionista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --wine: #6B1E2A; --wine-dark: #4A1018; --wine-mid: #8B2635;
+      --green: #4A7C59; --beige: #FAF7F4; --beige-mid: #F5EDE6;
+      --beige-dark: #EAE0D8; --brown: #8A7060; --brown-dark: #3D2015;
+      --gold: #C9A96E; --gold-light: #F5E6C8;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Jost', sans-serif; background: var(--beige); color: var(--brown-dark); overflow-x: hidden; }
+
+    .top-bar { background: var(--green); color: #fff; text-align: center; padding: 0.7rem 1rem; font-size: 0.8rem; letter-spacing: 0.4px; }
+
+    .hero { background: linear-gradient(150deg, #3A0E18 0%, #6B1E2A 45%, #9B3545 100%); padding: 5rem 1.5rem 6rem; text-align: center; position: relative; overflow: hidden; }
+    .hero-circle-1 { position: absolute; top: -100px; right: -100px; width: 350px; height: 350px; background: rgba(255,255,255,0.04); border-radius: 50%; }
+    .hero-circle-2 { position: absolute; bottom: -80px; left: -80px; width: 260px; height: 260px; background: rgba(255,255,255,0.03); border-radius: 50%; }
+    .hero-inner { position: relative; z-index: 1; max-width: 580px; margin: 0 auto; }
+    .badge { display: inline-block; background: rgba(201,169,110,0.2); color: var(--gold-light); font-size: 10px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; padding: 7px 22px; border-radius: 30px; border: 1px solid rgba(201,169,110,0.35); margin-bottom: 1.8rem; }
+    .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(3.2rem, 10vw, 5rem); font-weight: 300; color: #fff; line-height: 1.05; font-style: italic; margin-bottom: 0.3rem; }
+    .hero h1 span { font-style: normal; font-weight: 600; color: var(--gold-light); display: block; }
+    .gold-line { width: 60px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 1.5rem auto; }
+    .hero-sub { font-size: 1.05rem; color: rgba(255,255,255,0.8); font-weight: 300; line-height: 1.75; max-width: 460px; margin: 0 auto 2.5rem; }
+    .hero-btn { display: inline-block; background: linear-gradient(135deg, var(--gold-light), #E8CF9A); color: var(--wine-dark); font-family: 'Jost', sans-serif; font-size: 0.95rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; padding: 1.1rem 3rem; border-radius: 50px; text-decoration: none; box-shadow: 0 8px 30px rgba(0,0,0,0.3); transition: transform 0.25s, box-shadow 0.25s; }
+    .hero-btn:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 14px 40px rgba(0,0,0,0.35); }
+    .hero-trust { display: flex; justify-content: center; align-items: center; gap: 1.5rem; margin-top: 2.5rem; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 7px; font-size: 0.78rem; color: rgba(255,255,255,0.6); font-weight: 300; }
+    .trust-dot { width: 5px; height: 5px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
+
+    .urgency { background: var(--gold); padding: 0.9rem 1rem; text-align: center; font-size: 0.85rem; font-weight: 500; color: var(--wine-dark); letter-spacing: 0.3px; }
+
+    .results-strip { background: var(--wine); padding: 2.5rem 1.5rem; }
+    .results-inner { max-width: 640px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center; }
+    .result-num { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 600; color: var(--gold-light); line-height: 1; margin-bottom: 0.3rem; }
+    .result-label { font-size: 0.75rem; color: rgba(255,255,255,0.65); font-weight: 300; line-height: 1.4; }
+
+    .section { max-width: 640px; margin: 0 auto; padding: 3.5rem 1.5rem; }
+    .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 5vw, 2.4rem); font-weight: 400; color: var(--wine); text-align: center; line-height: 1.25; margin-bottom: 0.5rem; }
+    .section-sub { text-align: center; font-size: 0.88rem; color: var(--brown); font-weight: 300; margin-bottom: 2.2rem; line-height: 1.6; }
+
+    .promise-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .promise-card { background: #fff; border: 1px solid var(--beige-dark); border-radius: 16px; padding: 1.5rem 1.2rem; text-align: center; transition: transform 0.2s, box-shadow 0.2s; }
+    .promise-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(107,30,42,0.08); }
+    .promise-icon { font-size: 2rem; margin-bottom: 0.7rem; display: block; }
+    .promise-card h3 { font-size: 0.9rem; font-weight: 500; color: var(--wine); margin-bottom: 6px; }
+    .promise-card p { font-size: 0.8rem; color: #6A5248; line-height: 1.55; font-weight: 300; }
+
+    .includes-section { background: #fff; border-top: 1px solid var(--beige-dark); border-bottom: 1px solid var(--beige-dark); }
+    .include-item { display: flex; align-items: flex-start; gap: 16px; padding: 1.2rem 0; border-bottom: 1px solid #F5EEE8; }
+    .include-item:last-child { border-bottom: none; }
+    .check-circle { width: 32px; height: 32px; background: var(--green); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+    .check-circle svg { width: 14px; height: 14px; }
+    .include-item h4 { font-size: 0.92rem; font-weight: 500; color: #2C1810; margin-bottom: 4px; }
+    .include-item p { font-size: 0.8rem; color: var(--brown); line-height: 1.55; font-weight: 300; }
+
+    .for-who-box { background: var(--beige-mid); border-radius: 18px; padding: 2rem 1.5rem; border: 1px solid var(--beige-dark); }
+    .who-item { display: flex; align-items: center; gap: 13px; padding: 0.7rem 0; font-size: 0.9rem; color: var(--brown-dark); font-weight: 400; border-bottom: 1px solid rgba(107,30,42,0.07); }
+    .who-item:last-child { border-bottom: none; }
+    .who-check { width: 22px; height: 22px; background: rgba(107,30,42,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.7rem; color: var(--wine); font-weight: 600; }
+
+    .testimonials-section { background: linear-gradient(180deg, #FAF7F4 0%, #F2E8E1 100%); border-top: 1px solid var(--beige-dark); border-bottom: 1px solid var(--beige-dark); }
+    .testimonials-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .testimonial-card { background: #fff; border-radius: 16px; padding: 1.6rem 1.4rem; border: 1px solid var(--beige-dark); position: relative; }
+    .testimonial-card::before { content: '"'; font-family: 'Cormorant Garamond', serif; font-size: 5rem; color: var(--wine); opacity: 0.12; position: absolute; top: -10px; left: 16px; line-height: 1; }
+    .stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 0.7rem; letter-spacing: 2px; }
+    .testimonial-text { font-size: 0.88rem; color: #4A3028; line-height: 1.7; font-weight: 400; font-style: italic; margin-bottom: 1.1rem; }
+    .testimonial-author { display: flex; align-items: center; gap: 10px; }
+    .author-avatar { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 600; flex-shrink: 0; }
+    .av-pink { background: #F5D5DF; color: var(--wine); }
+    .av-green { background: #D5EAD8; color: #2A5C38; }
+    .av-beige { background: #EDE0D0; color: #6B4020; }
+    .author-name { font-size: 0.85rem; font-weight: 500; color: #2C1810; }
+    .author-detail { font-size: 0.75rem; color: var(--brown); font-weight: 300; }
+    .result-badge { display: inline-block; background: rgba(74,124,89,0.1); color: #2A5C38; font-size: 0.75rem; font-weight: 500; padding: 4px 12px; border-radius: 20px; border: 1px solid rgba(74,124,89,0.2); margin-bottom: 0.8rem; width: fit-content; }
+
+    .about-section { background: var(--wine); }
+    .about-inner { max-width: 640px; margin: 0 auto; padding: 3.5rem 1.5rem; text-align: center; }
+    .about-title { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 300; color: rgba(255,255,255,0.7); margin-bottom: 0.5rem; font-style: italic; }
+    .about-name { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 600; color: var(--gold-light); margin-bottom: 1.5rem; }
+    .about-text { font-size: 0.9rem; color: rgba(255,255,255,0.75); line-height: 1.8; font-weight: 300; max-width: 480px; margin: 0 auto; }
+    .about-divider { width: 50px; height: 1px; background: var(--gold); margin: 1.5rem auto; opacity: 0.5; }
+
+    .price-section { padding: 3.5rem 1.5rem; max-width: 640px; margin: 0 auto; }
+    .price-box { background: linear-gradient(145deg, #3A0E18, #7A1F2D, #9B3545); border-radius: 24px; padding: 3rem 2rem; text-align: center; position: relative; overflow: hidden; box-shadow: 0 20px 60px rgba(107,30,42,0.35); }
+    .price-box::before { content: ''; position: absolute; top: -60px; right: -60px; width: 200px; height: 200px; background: rgba(255,255,255,0.04); border-radius: 50%; }
+    .price-box-inner { position: relative; z-index: 1; }
+    .price-tag { display: inline-block; background: rgba(201,169,110,0.2); color: var(--gold-light); font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; padding: 5px 16px; border-radius: 20px; border: 1px solid rgba(201,169,110,0.3); margin-bottom: 1.2rem; }
+    .price-old { font-size: 0.9rem; color: rgba(255,255,255,0.38); text-decoration: line-through; margin-bottom: 4px; }
+    .price-value { font-family: 'Cormorant Garamond', serif; font-size: clamp(3.5rem, 10vw, 5rem); font-weight: 600; color: var(--gold-light); line-height: 1; margin-bottom: 0.3rem; }
+    .price-desc { font-size: 0.78rem; color: rgba(255,255,255,0.5); margin-bottom: 2.2rem; }
+    .price-includes { display: flex; flex-direction: column; gap: 8px; margin-bottom: 1.8rem; }
+    .price-item { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.82rem; color: rgba(255,255,255,0.7); font-weight: 300; }
+    .pi-dot { width: 5px; height: 5px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
+    .cta-btn { display: block; background: linear-gradient(135deg, var(--gold-light), #E8CF9A); color: var(--wine-dark); font-family: 'Jost', sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; padding: 1.2rem 2rem; border-radius: 50px; text-decoration: none; margin-bottom: 1.4rem; box-shadow: 0 6px 24px rgba(0,0,0,0.25); transition: transform 0.2s, box-shadow 0.2s; }
     .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
     .guarantee { font-size: 0.76rem; color: rgba(255,255,255,0.45); display: flex; align-items: center; justify-content: center; gap: 6px; }
 
@@ -124,7 +225,7 @@
       <h1>Emagreça<span>Já</span></h1>
       <div class="gold-line"></div>
       <p class="hero-sub">O protocolo que transforma sua alimentação de forma prática e definitiva — sem dietas radicais, sem passar fome, sem abrir mão da sua vida.</p>
-      <a href="https://pay.kiwify.com.br/lVAFGd9" class="hero-btn">✨ Quero começar agora</a>
+      <a href="https://pay.hotmart.com/O102553174O" class="hero-btn">✨ Quero começar agora</a>
       <div class="hero-trust">
         <div class="trust-item"><div class="trust-dot"></div>Acesso imediato</div>
         <div class="trust-item"><div class="trust-dot"></div>100% digital</div>
@@ -259,7 +360,7 @@
           <div class="price-item"><div class="pi-dot"></div>Orientações nutricionais exclusivas</div>
           <div class="price-item"><div class="pi-dot"></div>PDF para baixar agora</div>
         </div>
-        <a href="https://pay.kiwify.com.br/lVAFGd9" class="cta-btn">✨ Quero meu protocolo agora</a>
+        <a href="https://pay.hotmart.com/O102553174O" class="cta-btn">✨ Quero meu protocolo agora</a>
         <p class="guarantee">🔒 Compra 100% segura &nbsp;·&nbsp; Pagamento protegido</p>
       </div>
     </div>
